@@ -1,0 +1,21 @@
+body{font-family:Arial;background:#f1f1f1;padding:40px 0;}
+.container{width:350px;margin:auto;background:#fff;padding:20px;border-radius:10px;}
+.title{text-align:center;color:#ff4c8b;font-weight:bold;font-size:20px;margin-bottom:20px;}
+.option{border:1px solid #ccc;border-radius:8px;padding:12px;margin-bottom:18px;position:relative;transition:0.25s;}
+.option.active{border:2px solid #ff4c8b;background:#fff8fb;}
+.most-popular{position:absolute;top:-12px;right:10px;background:#ff4c8b;color:#fff;font-size:11px;padding:3px 8px;border-radius:4px;}
+.option-header{display:flex;align-items:center;cursor:pointer;}
+.radio{margin-right:10px;}
+.content{display:flex;justify-content:space-between;width:100%;}
+.unit-title{font-weight:bold;}
+.discount{background:#ff4c8b;color:#fff;font-size:11px;padding:2px 6px;border-radius:4px;display:inline-block;margin-top:4px;}
+.price{font-weight:bold;}
+.dropdowns{max-height:300px;overflow:hidden;transition:max-height .35s ease;}
+.option:not(.active) .dropdowns{max-height:0;}
+.drop-row{display:flex;justify-content:space-between;margin-bottom:10px;}
+.drop-row label{font-size:12px;margin-bottom:2px;display:block;}
+select{width:135px;padding:6px;border:1px solid #ccc;border-radius:5px;}
+.free-delivery{color:#ff4c8b;margin:5px 0;}
+.total{display:flex;justify-content:space-between;font-weight:bold;font-size:16px;margin-bottom:15px;}
+.add-to-cart{width:100%;background:#ff4c8b;color:#fff;padding:14px;border:none;border-radius:8px;font-size:16px;cursor:pointer;}
+.footer{text-align:center;color:#999;font-size:11px;margin-top:10px;}

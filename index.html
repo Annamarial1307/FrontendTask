@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BOGO UI</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+<h2 class="title">YAY! It's BOGO</h2>
+
+<div class="option" id="opt1">
+<label class="option-header">
+<input type="radio" name="unit" class="radio" data-price="10">
+<div class="content">
+<div class="left">
+<p class="unit-title">1 Unit</p>
+<span class="discount">10% Off</span>
+<p class="sub">Standard Price</p>
+</div>
+<div class="price">$10.00 USD</div>
+</div>
+</label>
+</div>
+
+<div class="option active" id="opt2">
+<div class="most-popular">MOST POPULAR</div>
+<label class="option-header">
+<input type="radio" name="unit" class="radio" checked data-price="18">
+<div class="content">
+<div class="left">
+<p class="unit-title">2 Unit</p>
+<span class="discount">20% Off</span>
+</div>
+<div class="price">$18.00 USD</div>
+</div>
+</label>
+
+<div class="dropdowns">
+<div class="drop-row">
+<div><label>Size</label><select><option>Select</option><option>S</option><option>M</option><option>L</option></select></div>
+<div><label>Colour</label><select><option>Select</option><option>Black</option><option>Red</option><option>Blue</option></select></div>
+</div>
+<div class="drop-row">
+<div><label>Size</label><select><option>Select</option><option>S</option><option>M</option><option>L</option></select></div>
+<div><label>Colour</label><select><option>Select</option><option>Black</option><option>Red</option><option>Blue</option></select></div>
+</div>
+</div>
+</div>
+
+<div class="option" id="opt3">
+<label class="option-header">
+<input type="radio" name="unit" class="radio" data-price="24">
+<div class="content">
+<div class="left">
+<p class="unit-title">3 Unit</p>
+<span class="discount">30% Off</span>
+</div>
+<div class="price">$24.00 USD</div>
+</div>
+</label>
+</div>
+
+<p class="free-delivery">Free Delivery</p>
+<div class="total"><span>Total:</span><span id="total-price">$18.00 USD</span></div>
+<button class="add-to-cart">+ Add to Cart</button>
+<p class="footer">© Powered by Pumpar</p>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
